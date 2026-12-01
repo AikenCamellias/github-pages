@@ -27,12 +27,12 @@ The Aiken Camellia Society meets the second Thursday evening of each month, Octo
 
 | Date | Event |
 |------|-------|
-| October 9th, 2025 | Mark Crawford: 4 Season of Camellias |
-| November 13th, 2025 | Ryan Trustee: Figs in the Garden |
-| December 11th, 2025 | Gentry Massey-Williams: Camellias at Magnolia |
-| January 8th 2026 | Peggy All |
-| February 12th 2026 | Aiken Camellia Society Auction |
-| March 12th 2026 | Forrest Latta: Camellias, an International Language |
+| October 8th, 2025 | Gene Phillips: Camellia Organizations |
+| November 12th, 2025 | Jonas Meyer: Year round gardening with Theaceae|
+| December 10th, 2025 | Heather Levy: The Ecology of Hitchcock Woods |
+| January 14th 2026 | Tom Poland |
+| February 11th 2026 | Aiken Camellia Society Auction |
+| March 11th 2026 | TBD |
 
 ---
 
