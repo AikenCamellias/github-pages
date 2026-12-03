@@ -47,4 +47,20 @@ events:
   location: 1000 College Blvd bldg 23, Pensacola, FL 32504, USA
   start: '2026-12-12'
   title: Pensacola Camellia Club
-last_updated: '2026-12-02T08:28:06.706601+00:00'
+- all_day: true
+  description: See show schedule <a href="https://acs-cdn-e0eee5cdezb2dqdm.z03.azurefd.net/assets/Gainesville%20Camellia%20Society%20-%202027%202.pdf">here</a>
+  display_date: January 2
+  display_time: '[See Calendar](/events/#calendar)'
+  end: '2027-01-03'
+  location: Kanapaha Botanical Gardens, 4700 SW 58th Dr, Gainesville, FL 32608, USA
+  start: '2027-01-02'
+  title: ' Gainesville Camellia Society'
+- all_day: true
+  description: See show schedule <a href="https://acs-cdn-e0eee5cdezb2dqdm.z03.azurefd.net/assets/Northshore%20Camellia%20Club%20Show%20Schedule%20-%202027.pdf">here</a>
+  display_date: January 2
+  display_time: '[See Calendar](/events/#calendar)'
+  end: '2027-01-03'
+  location: Greenwood Event Center, 75082 LA-25, Covington, LA 70435
+  start: '2027-01-02'
+  title: Northshore Camellia Club
+last_updated: '2026-12-03T13:05:18.075365+00:00'
