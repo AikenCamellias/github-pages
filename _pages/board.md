@@ -27,9 +27,8 @@ The Aiken Camellia Society is led by a dedicated group of volunteers who work to
 
 | Committee | Chair |
 |-----------|-------|
-| Membership | *Karyn Bland* |
-| Programs | *Harrison Howell* |
-| Show | *Paul Greenway* |
+| Show Chair | *Paul Greenway* |
+| Show Co-chair | *Paul Cloessner | 
 
 ---
 
