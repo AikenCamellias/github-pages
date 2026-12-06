@@ -28,7 +28,7 @@ The Aiken Camellia Society is led by a dedicated group of volunteers who work to
 | Committee | Chair |
 |-----------|-------|
 | Show Chair | *Paul Greenway* |
-| Show Co-chair | *Paul Cloessner | 
+| Show Co-chair | *Paul Cloessner* | 
 
 ---
 
