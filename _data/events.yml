@@ -1,26 +1,4 @@
 events:
-- all_day: false
-  description: '<span><span>December Program: The Ecology Hitchcock Woods<br><br>Thursday,
-    December 10th, 2026 from 6:30 PM - 7:30 PM <br><br>Stevenson McClelland Building,
-    St. Thaddeus Episcopal Church <br><br><a href="https://www.google.com/maps/place/129+Pendleton+St+SW,+Aiken,+SC+29801/@33.561355,-81.724648,793m/data=!3m2!1e3!4b1!4m6!3m5!1s0x88f84d062d7c30eb:0x239d6633569e1a7b!8m2!3d33.561355!4d-81.724648!16s%2Fg%2F11c1h00qhb?entry=ttu&g_ep=EgoyMDI2MDkyNy4xIKXMDSoASAFQAw%3D%3D"
-    target="_blank">129 Pendleton St SW</a></span></span><br><span><span> </span></span><br><span><span>Aiken
-    SC 29801</span></span><br><span><span> </span></span><br><span><span>Heather Levy
-    is the Education and Grants Coordinator for the Hitchcock Woods Foundation. The
-    Woods, consisting of 2,100 acres of forest and over 70 miles of trails, is a natural
-    wonder of ecosystems. Heather will speak on the ecology and management of Hitchcock
-    Woods.</span></span><br><br><p>See the meeting agenda <a href="https://drive.proton.me/urls/WSVJ8FK9KC#0OkhAVctmWys"
-    target="_blank">here</a></p><p>A raffle for the Camellias below will be held after
-    the presentation:</p><p><a href="https://www.americancamellias.com/education-and-camellia-care/acs-camellia-encyclopedia/camellias-beginning-with-l/lavender-prince-ii"
-    target="_blank">Lavender Prince II</a> (Grafted 2025)</p><p><a href="https://www.americancamellias.com/education-and-camellia-care/acs-camellia-encyclopedia/camellias-beginning-with-t/tama-vino"
-    target="_blank">Tama Vino</a></p><p><a href="https://www.americancamellias.com/education-and-camellia-care/acs-camellia-encyclopedia/camellias-beginning-with-b/betty-sheffield-pink"
-    target="_blank">Betty Sheffield Pink</a></p><p><a href="https://www.americancamellias.com/education-and-camellia-care/acs-camellia-encyclopedia/camellias-beginning-with-f/fragrant-pink"
-    target="_blank">Fragrant Pink</a></p><span><span> </span></span><br><span><span> </span></span>'
-  display_date: December 10, 2026
-  display_time: 06:30 PM - 07:30 PM
-  end: '2026-12-10T19:30:00-05:00'
-  location: 129 Pendleton St SW, Aiken, SC 29801, USA
-  start: '2026-12-10T18:30:00-05:00'
-  title: Club Meeting - The Ecology of Hitchcock Woods
 - all_day: true
   description: '<span>December 12, 2026</span><br><span> </span><br><span>Pensacola
     Camellia Club<br>Jean &amp; Paul Amos Performance Center, 1000 College Blvd, Bldg
@@ -50,4 +28,30 @@ events:
   location: Greenwood Event Center, 75082 LA-25, Covington, LA 70435
   start: '2027-01-02'
   title: Northshore Camellia Club
-last_updated: '2026-12-10T01:15:58.883200+00:00'
+- all_day: true
+  description: See show schedule <a href="https://acs-cdn-e0eee5cdezb2dqdm.z03.azurefd.net/assets/Southern%20California%20Camellia%20Society%20-%202027.pdf">here</a>
+  display_date: January 9
+  display_time: '[See Calendar](/events/#calendar)'
+  end: '2027-01-10'
+  location: Los Angeles County Arboretum Service Yard, 301 N Baldwin Ave, Arcadia,
+    CA 91007, USA
+  start: '2027-01-09'
+  title: Southern California Camellia Society
+- all_day: true
+  description: See show schedule <a href="https://acs-cdn-e0eee5cdezb2dqdm.z03.azurefd.net/assets/Lakeland%20Camellia%20Society%20Show%20Schedule%20-%20%202027.pdf">here</a>
+  display_date: January 9
+  display_time: '[See Calendar](/events/#calendar)'
+  end: '2027-01-10'
+  location: First Presbyterian Church of Lakeland, 175 Lake Hollingsworth Dr, Lakeland,
+    FL 33801, USA
+  start: '2027-01-09'
+  title: Lakeland Camellia Society
+- all_day: true
+  description: See show schedule <a href="https://acs-cdn-e0eee5cdezb2dqdm.z03.azurefd.net/assets/Tallahassee%20Show%20Schedule%202027%20FINAL.pdf">here</a>
+  display_date: January 9
+  display_time: '[See Calendar](/events/#calendar)'
+  end: '2027-01-10'
+  location: 3125 Conner Blvd, Tallahassee, FL 32399, USA
+  start: '2027-01-09'
+  title: Tallahassee Camellia Society
+last_updated: '2026-12-11T04:08:04.248815+00:00'
