@@ -1,18 +1,5 @@
 events:
 - all_day: true
-  description: '<span>December 12, 2026</span><br><span> </span><br><span>Pensacola
-    Camellia Club<br>Jean &amp; Paul Amos Performance Center, 1000 College Blvd, Bldg
-    23, Pensacola, FL 32504</span><br><span><br>Show Chair/Contact: Christi Hankins</span><br><span><br>Show
-    Schedule: <a href="https://acs-cdn-e0eee5cdezb2dqdm.z03.azurefd.net/assets/Pensacola
-    Camellia Club Show Schedule - 2026.pdf">Pensacola Camellia Club Show Schedule
-    - 2026</a></span>'
-  display_date: December 12
-  display_time: '[See Calendar](/events/#calendar)'
-  end: '2026-12-13'
-  location: 1000 College Blvd bldg 23, Pensacola, FL 32504, USA
-  start: '2026-12-12'
-  title: Pensacola Camellia Club
-- all_day: true
   description: See show schedule <a href="https://acs-cdn-e0eee5cdezb2dqdm.z03.azurefd.net/assets/Gainesville%20Camellia%20Society%20-%202027%202.pdf">here</a>
   display_date: January 2
   display_time: '[See Calendar](/events/#calendar)'
@@ -54,4 +41,4 @@ events:
   location: 3125 Conner Blvd, Tallahassee, FL 32399, USA
   start: '2027-01-09'
   title: Tallahassee Camellia Society
-last_updated: '2026-12-13T02:32:56.716608+00:00'
+last_updated: '2026-12-14T02:18:56.255113+00:00'
