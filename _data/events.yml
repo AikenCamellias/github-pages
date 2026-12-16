@@ -41,4 +41,12 @@ events:
   location: 3125 Conner Blvd, Tallahassee, FL 32399, USA
   start: '2027-01-09'
   title: Tallahassee Camellia Society
-last_updated: '2026-12-15T08:16:06.478733+00:00'
+- all_day: false
+  description: ''
+  display_date: January 14, 2027
+  display_time: 06:30 PM - 07:30 PM
+  end: '2027-01-14T19:30:00-05:00'
+  location: 129 Pendleton St SW, Aiken SC 29801
+  start: '2027-01-14T18:30:00-05:00'
+  title: Aiken Camellia Society Meeting
+last_updated: '2026-12-16T04:55:49.774809+00:00'
