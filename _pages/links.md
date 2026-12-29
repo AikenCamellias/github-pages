@@ -46,6 +46,10 @@ A collection of resources for camellia enthusiasts.
 - **[Nuseries Caroliniana](https://nurcar.com/)** - A North Augusta mail order nursery specializing in Tea Olives
 - **[Woodlanders](https://woodlanders.net/)** - An Aiken based mail order nursery
 
+## Governance
+
+- **[Public Meeting Info](https://drive.proton.me/urls/H6X1172F9G#Xuk7VB8LXxr0)** - Meeting minutes and agendas of society activities
+
 ---
 
 *Have a link to suggest? Contact us at [contact@aikencamellias.org](mailto:contact@aikencamellias.org).*
