@@ -1,46 +1,4 @@
 events:
-- all_day: true
-  description: See show schedule <a href="https://acs-cdn-e0eee5cdezb2dqdm.z03.azurefd.net/assets/Gainesville%20Camellia%20Society%20-%202027%202.pdf">here</a>
-  display_date: January 2
-  display_time: '[See Calendar](/events/#calendar)'
-  end: '2027-01-03'
-  location: Kanapaha Botanical Gardens, 4700 SW 58th Dr, Gainesville, FL 32608, USA
-  start: '2027-01-02'
-  title: ' Gainesville Camellia Society'
-- all_day: true
-  description: See show schedule <a href="https://acs-cdn-e0eee5cdezb2dqdm.z03.azurefd.net/assets/Northshore%20Camellia%20Club%20Show%20Schedule%20-%202027.pdf">here</a>
-  display_date: January 2
-  display_time: '[See Calendar](/events/#calendar)'
-  end: '2027-01-03'
-  location: Greenwood Event Center, 75082 LA-25, Covington, LA 70435
-  start: '2027-01-02'
-  title: Northshore Camellia Club
-- all_day: true
-  description: See show schedule <a href="https://acs-cdn-e0eee5cdezb2dqdm.z03.azurefd.net/assets/Southern%20California%20Camellia%20Society%20-%202027.pdf">here</a>
-  display_date: January 9
-  display_time: '[See Calendar](/events/#calendar)'
-  end: '2027-01-10'
-  location: Los Angeles County Arboretum Service Yard, 301 N Baldwin Ave, Arcadia,
-    CA 91007, USA
-  start: '2027-01-09'
-  title: Southern California Camellia Society
-- all_day: true
-  description: See show schedule <a href="https://acs-cdn-e0eee5cdezb2dqdm.z03.azurefd.net/assets/Lakeland%20Camellia%20Society%20Show%20Schedule%20-%20%202027.pdf">here</a>
-  display_date: January 9
-  display_time: '[See Calendar](/events/#calendar)'
-  end: '2027-01-10'
-  location: First Presbyterian Church of Lakeland, 175 Lake Hollingsworth Dr, Lakeland,
-    FL 33801, USA
-  start: '2027-01-09'
-  title: Lakeland Camellia Society
-- all_day: true
-  description: See show schedule <a href="https://acs-cdn-e0eee5cdezb2dqdm.z03.azurefd.net/assets/Tallahassee%20Show%20Schedule%202027%20FINAL.pdf">here</a>
-  display_date: January 9
-  display_time: '[See Calendar](/events/#calendar)'
-  end: '2027-01-10'
-  location: 3125 Conner Blvd, Tallahassee, FL 32399, USA
-  start: '2027-01-09'
-  title: Tallahassee Camellia Society
 - all_day: false
   description: ''
   display_date: January 14, 2027
@@ -57,4 +15,4 @@ events:
   location: First Presbyterian Church, 224 Barnwell Ave NW, Aiken, SC 29801, USA
   start: '2027-01-16'
   title: Aiken Camellia Society
-last_updated: '2026-12-28T21:20:42.044960+00:00'
+last_updated: '2026-12-29T18:29:28.548749+00:00'
