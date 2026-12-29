@@ -30,9 +30,9 @@ The Aiken Camellia Society meets the second Thursday evening of each month, Octo
 | October 8th, 2025 | Gene Phillips: Camellia Organizations |
 | November 12th, 2025 | Jonas Meyer: Year round gardening with Theaceae|
 | December 10th, 2025 | Heather Levy: The Ecology of Hitchcock Woods |
-| January 14th 2026 | Tom Poland |
-| February 11th 2026 | Aiken Camellia Society Auction |
-| March 11th 2026 | TBD |
+| January 14th 2026 | TBD |
+| February 11th 2026 | Edgefield Tea at Magnolia Dale |
+| March 11th 2026 | Camellia Auction |
 
 ---
 
@@ -47,7 +47,7 @@ The Aiken Camellia Society meets the second Thursday evening of each month, Octo
 | Event | Date | Location |
 |-------|------|----------|
 | The Aiken Camellia Show | *The Second Saturday in January* | *First Presbyterian Church* |
-| Club Camellia Auction | *February's club meeting* | *St. Thaddeus Episcopal Church* |
+| Camellia Auction | *March meeting* | *St. Thaddeus Episcopal Church* |
 | Lookaway Hall Camellia Exhibition | *The first or second Saturday in March, check the calendar for the exact date* | *Lookaway Hall* |
 
 ---
